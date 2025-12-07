@@ -1,0 +1,26 @@
+<div>
+  <form [formGroup]="sitterForm" (ngSubmit)="onSubmit()">
+    <label>name</label>
+    <input formControlName="name" placeholder="enter name" type="text">
+    <br>
+    <label>age</label>
+    <input formControlName="age" type="number" placeholder="enter age">
+    <br>
+    <label>experience</label>
+    <input formControlName="experience" type="number" placeholder="enter experience">
+    <br>
+    <label>specialty</label>
+    <select formControlName="specialty">
+      <option value="dog">Dogs</option>
+      <option value="cat">Cats</option>
+      <option value="fish">Fish</option>
+    </select>
+    <br>
+    <label>Available</label>
+    <input type="checkbox" formControlName="available">
+    <br>
+    <input formControlName="photo" type="text" placeholder="enter photo">
+    <br>
+    <input type="submit" value="Submit">
+  </form>
+</div>
